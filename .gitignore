@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Por defecto, ignorar todo en raíz
+/*
+
+# Whitelist
+!/.gitignore
+!/FASE I/
+!/FASE II/
+
+# Dentro de FASE I/ y FASE II/: solo .md (no docx, pdf, media, etc.)
+FASE I/*
+!FASE I/*.md
+FASE II/*
+!FASE II/*.md
+
+# Excluir anexo interno (estimaciones privadas)
+FASE II/_ANEXO_INTERNO_ESTIMACIONES.md
